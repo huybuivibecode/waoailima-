@@ -1,0 +1,8 @@
+streamlit
+plotly
+pandas
+google-api-python-client
+torch
+transformers
+py-vncorenlp
+wordcloud

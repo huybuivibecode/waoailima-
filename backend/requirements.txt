@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+pandas>=2.0
+pyarrow
+scikit-learn
+torch
+transformers
+py-vncorenlp
+pyvi
+wordcloud
+keyring; sys_platform == "win32"
